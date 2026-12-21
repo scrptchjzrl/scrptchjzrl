@@ -1,16 +1,69 @@
 <p align="center"><img src="HEADER.svg" width="100%" alt="Jezreel M. Sumulat, full stack developer and visual artist"></p>
  
-## About me
+## ABOUT ME
  
 I’m a developer and visual artist from the Philippines, and a Licensed Professional Teacher (TLEd-ICT). I design and build software, and I also draw, paint and create graphics.
  
 [Email me](mailto:sumulatjezreel04@gmail.com) · [Credly badges](https://www.credly.com/users/jezreelsumulat)
  
-## Skills
+## SKILLS
  
 <p align="center"><img src="SKILLS.svg" width="100%" alt="Skills: security, cloud, software engineering, design, programming and networking"></p>
- 
-## Certificates
+  
+## EXPERIENCE
+
+- **IT Programmer** — *Philippine Heart Association (PHA)*
+- **Software Developer (Government Internship Program)** — *National Labor Relations Commission (NLRC)*
+- **Software Developer (500-Hour On-the-Job Training)** — *National Labor Relations Commission (NLRC)*
+- **Freelance Programmer & Technical Support** — *Self-Employed (Software Development, Mobile & Computer Repair)*
+- **Visual Artist** — *Fiverr · Lyceum Talent · Self-Employed (Mural & Portrait Art)*
+
+ ## EDUCATION
+
+- **Master of Information Systems** *(2026–Present | In Progress)*  
+  University of the Philippines Open University (UPOU)
+- **Teacher Certification Program** *(2024–2025)*  
+  Marikina Polytechnic College — *LET Passer (Secondary, ICT Major)*
+- **Bachelor of Science in Information Technology** *(2020–2024)*  
+  Colegio De Montalban
+  
+## TECH STACK & TOOLS
+
+**LANGUAGES**
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![VB.NET](https://img.shields.io/badge/VB.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**DATABASES, CLOUD & PLATFORMS**
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+
+**NETWORKING, SECURITY & CREATIVE**
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
+
+---
+
+## FEATURED PROJECTS
+
+- **[Smart City Surveillance Ethics Simulator](https://glitchclyde.github.io/mis-smart-city-surveillance-simulator/)** — Interactive web simulator built with Chart.js radar charts, Monte Carlo uncertainty bands, and step-by-step score breakdowns for IS 201.
+- **Python Language & Interpreter** — Multi-stage programming language design and interpreter project implemented in Python.
+- **Biometric & Payroll Sync Support** — Implementation and network maintenance support for ZKTeco biometric attendance synchronization.
+
+## CERTIFICATES
  
 Click a group to open it, then click a certificate to view it in full.
  
@@ -184,3 +237,10 @@ Click a group to open it, then click a certificate to view it in full.
 [Open the whole Simplilearn folder](https://drive.google.com/drive/folders/1pbfW40G9Ki6U_YrNXHH1EJqFXr06tmkz?usp=sharing)
  
 </details>
+
+## GITHUB STATS
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=scrptchjzrl&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=scrptchjzrl&layout=compact&theme=tokyonight" alt="Top Languages" />
+</p>
