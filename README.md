@@ -3,7 +3,42 @@
 ## ABOUT ME
  
 I’m a developer and visual artist from the Philippines, and a Licensed Professional Teacher (TLEd-ICT). I design and build software, and I also draw, paint and create graphics.
- 
+
+<h2 align="center">🌐 CONNECT WITH ME</h2>
+
+<p align="center">
+
+  <a href="YOUR_PORTFOLIO_URL">
+
+    <img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" />
+
+  </a>
+
+  <a href="YOUR_RESUME_URL">
+
+    <img src="https://img.shields.io/badge/RESUME-2563EB?style=for-the-badge&logo=googledocs&logoColor=white" />
+
+  </a>
+
+  <a href="https://www.credly.com/users/jezreelsumulat">
+
+    <img src="https://img.shields.io/badge/CREDLY-FF6B00?style=for-the-badge&logo=credly&logoColor=white" />
+
+  </a>
+
+  <a href="https://github.com/scrptchjzrl">
+
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+
+  </a>
+
+  <a href="YOUR_LINKEDIN_URL">
+
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+
+  </a>
+
+</p>
 [Email me](mailto:sumulatjezreel04@gmail.com) · [Credly badges](https://www.credly.com/users/jezreelsumulat)
  
 ## SKILLS
