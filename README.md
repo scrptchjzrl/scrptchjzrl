@@ -12,11 +12,16 @@ I’m a developer and visual artist from the Philippines, and a Licensed Profess
   
 ## EXPERIENCE
 
-- **IT Programmer** — *Philippine Heart Association (PHA)*
-- **Software Developer (Government Internship Program)** — *National Labor Relations Commission (NLRC)*
-- **Software Developer (500-Hour On-the-Job Training)** — *National Labor Relations Commission (NLRC)*
-- **Freelance Programmer & Technical Support** — *Self-Employed (Software Development, Mobile & Computer Repair)*
-- **Visual Artist** — *Fiverr · Lyceum Talent · Self-Employed (Mural & Portrait Art)*
+- **IT Programmer** <br>
+  *Philippine Heart Association (PHA)*
+- **Software Developer (Government Internship Program)** <br>
+  *National Labor Relations Commission (NLRC)*
+- **Software Developer (500-Hour On-the-Job Training)** <br>
+  *National Labor Relations Commission (NLRC)*
+- **Freelance Programmer & Technical Support** <br>
+  *Self-Employed (Software Development, Mobile & Computer Repair)*
+- **Visual Artist** <br>
+  *Fiverr · Lyceum Talent · Self-Employed (Mural & Portrait Art)*
 
  ## EDUCATION
 
@@ -29,7 +34,7 @@ I’m a developer and visual artist from the Philippines, and a Licensed Profess
   
 ## TECH STACK & TOOLS
 
-**LANGUAGES**
+- **Languages** <br>
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -39,7 +44,7 @@ I’m a developer and visual artist from the Philippines, and a Licensed Profess
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-**DATABASES, CLOUD & PLATFORMS**
+- **Databases, Cloud & Platforms:** <br>
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
@@ -48,7 +53,7 @@ I’m a developer and visual artist from the Philippines, and a Licensed Profess
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
 
-**NETWORKING, SECURITY & CREATIVE**
+- **Networking, Security & Creative:** <br>
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
@@ -59,9 +64,12 @@ I’m a developer and visual artist from the Philippines, and a Licensed Profess
 
 ## FEATURED PROJECTS
 
-- **[Smart City Surveillance Ethics Simulator](https://glitchclyde.github.io/mis-smart-city-surveillance-simulator/)** — Interactive web simulator built with Chart.js radar charts, Monte Carlo uncertainty bands, and step-by-step score breakdowns for IS 201.
-- **Python Language & Interpreter** — Multi-stage programming language design and interpreter project implemented in Python.
-- **Biometric & Payroll Sync Support** — Implementation and network maintenance support for ZKTeco biometric attendance synchronization.
+- **[Smart City Surveillance Ethics Simulator](https://glitchclyde.github.io/mis-smart-city-surveillance-simulator/)** <br>
+  *Interactive web simulator built with Chart.js radar charts, Monte Carlo uncertainty bands, and step-by-step score breakdowns for IS 201.*
+- **Python Language & Interpreter** <br>
+  *Multi-stage programming language design and interpreter project implemented in Python.*
+- **Biometric & Payroll Sync Support** <br>
+  *Implementation and network maintenance support for ZKTeco biometric attendance synchronization.*
 
 ## CERTIFICATES
  
