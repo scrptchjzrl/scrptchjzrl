@@ -214,23 +214,24 @@ Click a group to open it, then click a certificate to view it in full.
 </details>
 
 ## GITHUB STATS
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Always+Learning+New+Things;Building+Something+Awesome" />
 </p>
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=scrptchjzrl&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" />
 </p>
-
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=scrptchjzrl&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=scrptchjzrl&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
 
 ## CONTRIBUTION STREAK
-
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=scrptchjzrl&theme=tokyonight&hide_border=true" />
+</p>
+
+## CONTRIBUTION GRAPH
+<p align="center">
+  <img src="https://raw.githubusercontent.com/scrptchjzrl/scrptchjzrl/output/github-contribution-grid-snake-dark.svg" alt="GITHUB CONTRIBUTION GRAPH" />
 </p>
 
