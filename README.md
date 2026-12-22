@@ -221,8 +221,8 @@ Click a group to open it, then click a certificate to view it in full.
   <img src="https://komarev.com/ghpvc/?username=scrptchjzrl&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=scrptchjzrl&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=scrptchjzrl&layout=compact&theme=tokyonight" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=scrptchjzrl&show_icons=true&theme=tokyonight&custom_title=SCORPIO%27S%20GITHUB%20STATS" height="180" alt="GITHUB STATS" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=scrptchjzrl&layout=compact&theme=tokyonight&custom_title=MOST%20USED%20LANGUAGES" height="180" alt="MOST USED LANGUAGES" />
 </p>
 
 ## CONTRIBUTION STREAK
