@@ -1,7 +1,6 @@
 <p align="center"><img src="HEADER.svg" width="100%" alt="Jezreel M. Sumulat, full stack developer and visual artist"></p>
  
 ## ABOUT ME
- 
 I’m a developer and visual artist from the Philippines, and a Licensed Professional Teacher (TLEd-ICT). I design and build software, and I also draw, paint and create graphics.
 
 ## CONNECT WITH ME
@@ -14,33 +13,29 @@ I’m a developer and visual artist from the Philippines, and a Licensed Profess
 </p>
 
 ## SKILLS
- 
 <p align="center"><img src="SKILLS.svg" width="100%" alt="Skills: security, cloud, software engineering, design, programming and networking"></p>
   
 ## EXPERIENCE
-
-- **IT Programmer** <br>
-  *Philippine Heart Association (PHA)*
-- **Software Developer (Government Internship Program)** <br>
-  *National Labor Relations Commission (NLRC)*
-- **Software Developer (500-Hour On-the-Job Training)** <br>
-  *National Labor Relations Commission (NLRC)*
+- **IT Programmer** *Philippine Heart Association (PHA)* <br>
+  *(2024-Present)*
+- **Software Developer** *National Labor Relations Commission (NLRC)* <br>
+  *(6 Months Government Internship Program)*
+- **Software Developer** *National Labor Relations Commission (NLRC)* <br>
+  *(500-Hour On-the-Job Training)*
 - **Freelance Programmer & Technical Support** <br>
-  *Self-Employed (Software Development, Mobile & Computer Repair)*
+  *Self-Employed (Software Development Fiverr, Mobile & Computer Repair)*
 - **Visual Artist** <br>
-  *Fiverr · Lyceum Talent · Self-Employed (Mural & Portrait Art)*
+  *Fiverr · Lyceum Talent · Self-Employed (Mural & Portrait Artist)*
 
  ## EDUCATION
-
 - **Master of Information Systems** *(2026–Present | In Progress)*  
   University of the Philippines Open University (UPOU)
 - **Teacher Certification Program** *(2024–2025)*  
-  Marikina Polytechnic College — *LET Passer (Secondary, ICT Major)*
+  Marikina Polytechnic College — *LET Passer (Secondary, TLEd Major in ICT)*
 - **Bachelor of Science in Information Technology** *(2020–2024)*  
   Colegio De Montalban
   
 ## TECH STACK & TOOLS
-
 - **Languages** <br>
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
@@ -50,7 +45,6 @@ I’m a developer and visual artist from the Philippines, and a Licensed Profess
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
 - **Databases, Cloud & Platforms** <br>
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
@@ -59,7 +53,6 @@ I’m a developer and visual artist from the Philippines, and a Licensed Profess
 ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
-
 - **Networking, Security & Creative** <br>
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -67,10 +60,7 @@ I’m a developer and visual artist from the Philippines, and a Licensed Profess
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
 
----
-
 ## FEATURED PROJECTS
-
 - **[Smart City Surveillance Ethics Simulator](https://glitchclyde.github.io/mis-smart-city-surveillance-simulator/)** <br>
   *Interactive web simulator built with Chart.js radar charts, Monte Carlo uncertainty bands, and step-by-step score breakdowns for IS 201.*
 - **Python Language & Interpreter** <br>
@@ -79,13 +69,11 @@ I’m a developer and visual artist from the Philippines, and a Licensed Profess
   *Implementation and network maintenance support for ZKTeco biometric attendance synchronization.*
 
 ## CERTIFICATES
- 
 Click a group to open it, then click a certificate to view it in full.
- 
+
 <details>
 <summary><b>TESDA CERTIFICATES (5)</b></summary>
 <br>
- 
 <table>
 <tr>
 <td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/19nKNEKRQZ-7egZ-QUBOBRpjJDBXDuNKB/view?usp=sharing"><img src="https://drive.google.com/thumbnail?id=19nKNEKRQZ-7egZ-QUBOBRpjJDBXDuNKB&sz=w400" width="240" alt="NC II Computer System Servicing"></a><br><sub><a href="https://drive.google.com/file/d/19nKNEKRQZ-7egZ-QUBOBRpjJDBXDuNKB/view?usp=sharing">NC II Computer System Servicing</a></sub></td>
@@ -97,15 +85,11 @@ Click a group to open it, then click a certificate to view it in full.
 <td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/1YSgWdIXvBCzwL7XSnjSBD4zswnNRJTT_/view?usp=sharing"><img src="https://drive.google.com/thumbnail?id=1YSgWdIXvBCzwL7XSnjSBD4zswnNRJTT_&sz=w400" width="240" alt="Practicing COVID-19 Preventive Measures in the Workplace"></a><br><sub><a href="https://drive.google.com/file/d/1YSgWdIXvBCzwL7XSnjSBD4zswnNRJTT_/view?usp=sharing">Practicing COVID-19 Preventive Measures in the Workplace</a></sub></td>
 </tr>
 </table>
- 
-[Open the whole TESDA folder](https://drive.google.com/drive/folders/1xbdyQWQgevKKzbiipbSVtEEYtt3V-ZdP?usp=sharing)
- 
 </details>
  
 <details>
 <summary><b>CISCO CERTIFICATES (13)</b></summary>
 <br>
- 
 <table>
 <tr>
 <td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/1w0fEwAOI-uRa2h_bm5eqSPort1R7yHXq/view?usp=sharing"><img src="https://drive.google.com/thumbnail?id=1w0fEwAOI-uRa2h_bm5eqSPort1R7yHXq&sz=w400" width="240" alt="Computer Hardware Basics"></a><br><sub><a href="https://drive.google.com/file/d/1w0fEwAOI-uRa2h_bm5eqSPort1R7yHXq/view?usp=sharing">Computer Hardware Basics</a></sub></td>
@@ -131,15 +115,11 @@ Click a group to open it, then click a certificate to view it in full.
 <td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/15PXUpCTiYwoPB0mwbiEvEnnSJFW034Wz/view?usp=sharing"><img src="https://drive.google.com/thumbnail?id=15PXUpCTiYwoPB0mwbiEvEnnSJFW034Wz&sz=w400" width="240" alt="Python Essentials 2"></a><br><sub><a href="https://drive.google.com/file/d/15PXUpCTiYwoPB0mwbiEvEnnSJFW034Wz/view?usp=sharing">Python Essentials 2</a></sub></td>
 </tr>
 </table>
- 
-[Open the whole Cisco folder](https://drive.google.com/drive/folders/1UYWZa0X_5tE-vsd99KjcoxcYUJgbiS5-?usp=sharing)
- 
 </details>
  
 <details>
 <summary><b>DICT CERTIFICATES (33)</b></summary>
 <br>
- 
 <table>
 <tr>
 <td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/1MdZqrNmqpJTX3qgtmq6RWjExsI7uH85U/view?usp=sharing"><img src="https://drive.google.com/thumbnail?id=1MdZqrNmqpJTX3qgtmq6RWjExsI7uH85U&sz=w400" width="240" alt="DICT-ICT001 Digital Innovation in Government"></a><br><sub><a href="https://drive.google.com/file/d/1MdZqrNmqpJTX3qgtmq6RWjExsI7uH85U/view?usp=sharing">DICT-ICT001 Digital Innovation in Government</a></sub></td>
@@ -197,15 +177,11 @@ Click a group to open it, then click a certificate to view it in full.
 <td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/1Kfm4j6LvJMij7M2C7meqoW9wrBhDMTXK/view?usp=sharing"><img src="https://drive.google.com/thumbnail?id=1Kfm4j6LvJMij7M2C7meqoW9wrBhDMTXK&sz=w400" width="240" alt="DICT-DLS002 Navigating Google Workspace"></a><br><sub><a href="https://drive.google.com/file/d/1Kfm4j6LvJMij7M2C7meqoW9wrBhDMTXK/view?usp=sharing">DICT-DLS002 Navigating Google Workspace</a></sub></td>
 </tr>
 </table>
- 
-[Open the whole DICT folder](https://drive.google.com/drive/folders/1ok-IhzQ5vkM5AAh5JRjktvr04azOjGml?usp=sharing)
- 
 </details>
  
 <details>
 <summary><b>SIMPLILEARN CERTIFICATES (24)</b></summary>
 <br>
- 
 <table>
 <tr>
 <td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/14EuZeWDnyfwvGTkxipUf_CkcTxGNbQbe/view?usp=sharing"><img src="https://drive.google.com/thumbnail?id=14EuZeWDnyfwvGTkxipUf_CkcTxGNbQbe&sz=w400" width="240" alt="CAPM® Certification Course"></a><br><sub><a href="https://drive.google.com/file/d/14EuZeWDnyfwvGTkxipUf_CkcTxGNbQbe/view?usp=sharing">CAPM® Certification Course</a></sub></td>
@@ -248,9 +224,6 @@ Click a group to open it, then click a certificate to view it in full.
 <td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/1pot9QZdgklZt1pMCXUQs1vFYk1SfHwDA/view?usp=sharing"><img src="https://drive.google.com/thumbnail?id=1pot9QZdgklZt1pMCXUQs1vFYk1SfHwDA&sz=w400" width="240" alt="Responsible AI Applying AI Principles with Google Cloud"></a><br><sub><a href="https://drive.google.com/file/d/1pot9QZdgklZt1pMCXUQs1vFYk1SfHwDA/view?usp=sharing">Responsible AI Applying AI Principles with Google Cloud</a></sub></td>
 </tr>
 </table>
- 
-[Open the whole Simplilearn folder](https://drive.google.com/drive/folders/1pbfW40G9Ki6U_YrNXHH1EJqFXr06tmkz?usp=sharing)
- 
 </details>
 
 ## GITHUB STATS
