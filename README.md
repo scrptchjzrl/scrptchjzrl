@@ -10,7 +10,7 @@ I’m a developer and visual artist from the Philippines, and a Licensed Profess
   <a href="YOUR_RESUME_URL"><img src="https://img.shields.io/badge/RESUME-2563EB?style=for-the-badge&logo=googledocs&logoColor=white" /></a>
   <a href="https://www.credly.com/users/jezreel-sumulat/badges/credly"><img src="https://img.shields.io/badge/CREDLY-FF6B00?style=for-the-badge&logo=credly&logoColor=white" /></a>
   <a href="https://github.com/scrptchjzrl"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/jezreel-sumulat-70a5591b5/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 ## SKILLS
