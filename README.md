@@ -215,7 +215,7 @@ Click a group to open it, then click a certificate to view it in full.
 
 ## GITHUB STATS
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Always+Learning+New+Things;Building+Something+Awesome" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;I'm+Jezreel+M.+Sumulat;Let's+Build+Something+Awesome!" />
 </p>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=scrptchjzrl&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" />
