@@ -106,51 +106,80 @@ Click a group to open it, then click a certificate to view it in full.
 <details>
 <summary><b>DICT CERTIFICATES (33)</b></summary>
 <br>
+ 
+<h4 align="center">ICT Fundamentals</h4>
 <p align="center">
-**ICT Fundamentals**
 <a href="https://drive.google.com/file/d/1MdZqrNmqpJTX3qgtmq6RWjExsI7uH85U/view?usp=sharing"><img src="cards/dict-01.svg" width="260" alt="DICT-ICT001 Digital Innovation in Government"></a>
 <a href="https://drive.google.com/file/d/1JZjuyJla0FIhs1jq7a6cW7mrAYrfNSW1/view?usp=sharing"><img src="cards/dict-02.svg" width="260" alt="DICT-ICT003 Internet of Things Using Arduino in Tinker Cad"></a>
 <a href="https://drive.google.com/file/d/1oYo2DgVLH8Scy62oY7FyHR9DmQfumXoh/view?usp=sharing"><img src="cards/dict-03.svg" width="260" alt="DICT-ICT004 Big Data Fundamentals"></a>
-**Data Privacy**
+</p>
+
+<h4 align="center">Data Privacy</h4>
+<p align="center">
 <a href="https://drive.google.com/file/d/1ueuhRBANUPxiZqRmJamSXeqxEWy30wx4/view?usp=sharing"><img src="cards/dict-04.svg" width="260" alt="DICT-ICT006 Introduction to Data Privacy"></a>
 <a href="https://drive.google.com/file/d/1ktoPZSfz-dGrjIOGLYzNyS3sEv46lmd0/view?usp=sharing"><img src="cards/dict-05.svg" width="260" alt="DICT-ICT007 Data Privacy - Good Governance"></a>
-**Digital Transformation** 
+</p>
+
+<h4 align="center">Digital Transformation</h4>
+<p align="center">
 <a href="https://drive.google.com/file/d/1-zW8BSaSnD99FudF89ImMp0V5FYHTxCg/view?usp=sharing"><img src="cards/dict-06.svg" width="260" alt="DICT-ICT010 Digital Transformation 101 Reimagining Businesses"></a>
 <a href="https://drive.google.com/file/d/1VdpW7N-oDgAAglpRPRQcQtMwv1wJ3E4v/view?usp=sharing"><img src="cards/dict-07.svg" width="260" alt="DICT-ICT011 Intermediate Level of Digital Transformation"></a>
 <a href="https://drive.google.com/file/d/1ydEO2yk-vC7MXVicKrJEeuGwKY4bLgsP/view?usp=sharing"><img src="cards/dict-08.svg" width="260" alt="DICT-ICT012 Advanced Level of Digital Transformation"></a>
-**Cloud Computing**
+</p>
+
+<h4 align="center">Cloud Computing</h4>
+<p align="center">
 <a href="https://drive.google.com/file/d/1lqOzLr5IzHK9zUrekuDRm3zqv2Ec4ybk/view?usp=sharing"><img src="cards/dict-09.svg" width="260" alt="DICT-ICT014 Basic Level of Cloud Computing"></a>
 <a href="https://drive.google.com/file/d/13_Q08cL3xNsfKZPkMvAR9evaqfQfyRv7/view?usp=sharing"><img src="cards/dict-10.svg" width="260" alt="DICT-ICT015 Intermediate Level of Cloud Computing"></a>
 <a href="https://drive.google.com/file/d/1H8HPHXe5-V_62KVhSTada5zupoor1tbu/view?usp=sharing"><img src="cards/dict-11.svg" width="260" alt="DICT-ICT016 Advanced Level of Cloud Computing"></a>
-**Software Engineering**
+</p>
+
+<h4 align="center">Software Engineering</h4>
+<p align="center">
 <a href="https://drive.google.com/file/d/1Nr4D17N-JAx4SEvqss1APzMoXz4U1K15/view?usp=sharing"><img src="cards/dict-12.svg" width="260" alt="DICT-ICT018 Basic Level of Software Engineering"></a>
 <a href="https://drive.google.com/file/d/1Lc_OFOPfTLvWT5uveedMBLRaXvpo_tjv/view?usp=sharing"><img src="cards/dict-13.svg" width="260" alt="DICT-ICT013 Intermediate Level of Software Engineering"></a>
 <a href="https://drive.google.com/file/d/1s3a3YEkZABOoVToiJQR1rcF36kFo0yvV/view?usp=sharing"><img src="cards/dict-14.svg" width="260" alt="DICT-ICT017 Advanced Level of Software Engineering"></a>
-**Web Development**
+</p>
+
+<h4 align="center">Web Development</h4>
+<p align="center">
 <a href="https://drive.google.com/file/d/1zlilrn-aLzZgxE0xAxv7sVFGIMiOGto1/view?usp=sharing"><img src="cards/dict-15.svg" width="260" alt="DICT-WD001 Principles of Web Development and Introduction to HTML"></a>
 <a href="https://drive.google.com/file/d/1arv7zauBbOC3a08c6klhlK20s-aAHPco/view?usp=sharing"><img src="cards/dict-16.svg" width="260" alt="DICT-WD002 Using HTML and CSS to Design a website"></a>
 <a href="https://drive.google.com/file/d/16GYG7EGdsB9w2IQNm-2IiwiEcVzn7xMs/view?usp=sharing"><img src="cards/dict-17.svg" width="260" alt="DICT-WD003 Basic JavaScript for Web Development"></a>
 <a href="https://drive.google.com/file/d/1Tz5qrTvoxvnUl0x29LzByRP99ArHnZVt/view?usp=sharing"><img src="cards/dict-18.svg" width="260" alt="WD005 Project 1 Developing a Static Website"></a>
 <a href="https://drive.google.com/file/d/13hc6oEtmXfL8oSIb9LIyPaPdO02DF4p1/view?usp=sharing"><img src="cards/dict-19.svg" width="260" alt="WD008 Website Deployment via Cloud"></a>
-**Digital Marketing**
+</p>
+
+<h4 align="center">Digital Marketing</h4>
+<p align="center">
 <a href="https://drive.google.com/file/d/1p-ZZFctqHe3kZ9hI-9jVQye-4FrN8WSd/view?usp=sharing"><img src="cards/dict-20.svg" width="260" alt="DICT-DM001 Fundamentals of Marketing"></a>
 <a href="https://drive.google.com/file/d/1Uszk44gBlfyH9zhGklGBYoUaV4mEQaSo/view?usp=sharing"><img src="cards/dict-21.svg" width="260" alt="DICT-DM002 Digital Marketing Channels and Funnel"></a>
 <a href="https://drive.google.com/file/d/1sOFFeF0DOYRoGK5dAqOnKAeoFtkWfuOx/view?usp=sharing"><img src="cards/dict-22.svg" width="260" alt="DICT-DM003 Copywriting: Basics, Advertising Copy, Trends in Art and Design"></a>
 <a href="https://drive.google.com/file/d/1fftdW5OqQrzcrorNX3G7K0En2VRVhdGF/view?usp=sharing"><img src="cards/dict-23.svg" width="260" alt="DICT-DM004 Social Media Marketing"></a>
-**Mobile Application Development**
+</p>
+
+<h4 align="center">Mobile Application Development</h4>
+<p align="center">
 <a href="https://drive.google.com/file/d/1NSFEG8ZxJ6sFHjlqXh5k1B-pIO91hlep/view?usp=sharing"><img src="cards/dict-24.svg" width="260" alt="DICT-MAD006 Introduction to Android Application Development"></a>
 <a href="https://drive.google.com/file/d/1uC-atBzagp0xzBYc5Sdc6IGy-GMF5vRh/view?usp=sharing"><img src="cards/dict-25.svg" width="260" alt="DICT-MAD007 Basic Building Blocks of the User Interface"></a>
 <a href="https://drive.google.com/file/d/1RgoaYOA81m3C-5uAlPYb9Sxkt9oWZole/view?usp=sharing"><img src="cards/dict-26.svg" width="260" alt="DICT-MAD008 Android Fragments"></a>
 <a href="https://drive.google.com/file/d/14VJzeZ7noVcgSPGqwkRce8Fcn98eiQcP/view?usp=sharing"><img src="cards/dict-27.svg" width="260" alt="DICT-MAD009 Using Firebase as an Application Back End"></a>
-**Graphic Design**
+</p>
+
+<h4 align="center">Graphic Design</h4>
+<p align="center">
 <a href="https://drive.google.com/file/d/15K6x6FuCCBH2O9tPEsH0QD8DlCb0Zmk-/view?usp=sharing"><img src="cards/dict-28.svg" width="260" alt="DICT-GD001 Principles of Design"></a>
 <a href="https://drive.google.com/file/d/1sTprlINw8_Ixj55GnBPSuiQFR8CMJMBT/view?usp=sharing"><img src="cards/dict-29.svg" width="260" alt="DICT-GD002 Canva for Graphic Design"></a>
 <a href="https://drive.google.com/file/d/1zKHAb9N_amUJlod79wmVEeaBIPlBjttH/view?usp=sharing"><img src="cards/dict-30.svg" width="260" alt="DICT-GD003 Trends in Art and Design"></a>
 <a href="https://drive.google.com/file/d/1kAfbzIHsufLUJMr_0aWSXZAT4Jh3wwHa/view?usp=sharing"><img src="cards/dict-31.svg" width="260" alt="DICT-GD004 Functional Composition"></a>
-**Digital Literacy**
+</p>
+
+<h4 align="center">Digital Literacy</h4>
+<p align="center">
 <a href="https://drive.google.com/file/d/1i9bHxC_3lw6ECci3jc9vpJGl5XQTq96L/view?usp=sharing"><img src="cards/dict-32.svg" width="260" alt="DICT-DLS001 Digital Citizenship and Civility in the Workplace"></a>
 <a href="https://drive.google.com/file/d/1Kfm4j6LvJMij7M2C7meqoW9wrBhDMTXK/view?usp=sharing"><img src="cards/dict-33.svg" width="260" alt="DICT-DLS002 Navigating Google Workspace"></a>
 </p>
+
 </details>
  
 <details>
