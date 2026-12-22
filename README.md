@@ -234,14 +234,3 @@ Click a group to open it, then click a certificate to view it in full.
   <img src="https://streak-stats.demolab.com?user=scrptchjzrl&theme=tokyonight&hide_border=true" />
 </p>
 
-## CONTRIBUTION GRAPH
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=scrptchjzrl&theme=tokyo-night&hide_border=true" width="95%" />
-</p>
-
-## GITHUB ACHIEVEMENTS
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=scrptchjzrl&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
-
